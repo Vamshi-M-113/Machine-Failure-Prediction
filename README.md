@@ -137,7 +137,7 @@ This project is developed for educational and demonstration purposes. Prediction
 **Machapathri Vamshi**
 
 - 💼 LinkedIn: [Machapathri Vamshi](https://www.linkedin.com/in/vamshi-machapathri/)
-- 🚀 Streamlit App: [Live Demo](YOUR_STREAMLIT_APP_URL)
+- 🚀 Streamlit App: https://machine-failure-prediction-4prm5cjg6a3vnphyhdh5r5.streamlit.app/
 
 ---
 
