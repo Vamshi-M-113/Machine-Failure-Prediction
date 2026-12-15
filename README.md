@@ -12,7 +12,9 @@ The application provides an interactive dashboard built with Streamlit, allowing
 
 ## 🌐 Live Demo
 
-🚀 [**Try Machine Failure Prediction App**](YOUR_STREAMLIT_APP_URL)
+🚀 [**Try Machine Failure Prediction App**]
+link: https://machine-failure-prediction-4prm5cjg6a3vnphyhdh5r5.streamlit.app/
+
 
 ## ✨ Features
 
